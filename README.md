@@ -1,2 +1,8 @@
 # Automation-portfolio
-A portfolio of Python, SAP GUI Scripting, and Excel automation projects focused on business process optimization, data engineering, and reporting.
+Welcome to my automation portfolio!
+
+I'm Cristian-Mihai Costenar, a self-taught programmer focused on simplifying repetitive business processes through software.
+
+My projects primarily involve Python, SAP GUI Scripting, Excel automation, and data processing, with an emphasis on improving efficiency, reducing manual work, and making operational information more accessible.
+
+This portfolio documents my automation projects, their technical architecture, and how they connect to real-world business workflows.
