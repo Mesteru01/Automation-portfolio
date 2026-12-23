@@ -35,4 +35,4 @@ Additional Python, Excel VBA, and API-based utilities developed to simplify repe
 
 ## Business Architecture
 
-![Business Architecture v1](business-architecture-v1.png)
+![Business Architecture v1](business-arhitecture-v1.png)
