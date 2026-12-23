@@ -33,4 +33,26 @@ Additional Python, Excel VBA, and API-based utilities developed to simplify repe
 
 ## System Architecture
 
-A visual overview of how these automation projects connect will be added here.
+```mermaid
+flowchart TD
+    SAP["SAP GUI"]
+
+    SAP --> ZQ["ZQ_ME_001<br/>Purchasing Orders"]
+    SAP --> MB["MB51<br/>Goods Movements"]
+    SAP --> CL["CL30N<br/>Material Classification"]
+    SAP --> CO["COOIS<br/>Planned Orders"]
+
+    ZQ --> ZQX["ZQME001.xlsx"]
+    MB --> MBX["MB51.xlsx"]
+    CL --> CLX["CL30N.xlsx"]
+    CO --> COX["COOIS.xlsx"]
+
+    ZQX --> KPI["KPI Reporting"]
+    MBX --> KPI
+
+    ZQX --> PKT["PKT Ordering Preparation"]
+    CLX --> PKT
+
+    KPI --> REPORT["Excel KPI Reports"]
+    PKT --> ORDERS["Ordering Workbooks"]
+```
