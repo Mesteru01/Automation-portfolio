@@ -4,7 +4,7 @@ Python-based automation for extracting, validating, and maintaining operational 
 
 ## Technical Architecture
 
-![SAP Data Extraction Architecture](diagrams/sap-data-extraction-architecture-v1.png)
+![SAP Data Extraction Architecture](sap-data-extraction-architecture-v1.png)
 
 ## Explore the Automations
 
