@@ -1,82 +1,75 @@
 # SAP Data Extraction Automation
 
-A collection of Python automation projects designed to extract, validate, and maintain operational data from SAP.
-
-## Project Overview
-
-This project focuses on reducing repetitive SAP reporting tasks through automated data extraction, incremental updates, and reliable Excel integration.
-
-The automation covers several SAP transactions:
+Python-based automation for extracting, validating, and maintaining operational SAP datasets.
 
 ## Technical Architecture
 
-![SAP Data Extraction Architecture](sap-data-extraction-architecture-v1.png)
+![SAP Data Extraction Architecture](diagrams/sap-data-extraction-architecture-v1.png)
 
-### CL30N | Material Classification Automation
+## Explore the Automations
 
-Automates the extraction of SAP material classification data using Python and SAP GUI Scripting
+### 1. CL30N | Material Classification
 
-#### CL30N Implementation
+Automates the extraction of SAP material classification data.
 
-- **Execution Flow:** [View CL30N Workflow Diagram](diagrams/CL30N-workflow.png)
-- **Source Code:** [View CL30N script](scripts/Export_cl30n_REDACTED.py)
+- **[View Execution Flow](diagrams/CL30N-workflow.png)**
+- **[View Redacted Source Code](scripts/Export_cl30n_REDACTED.py)**
 
-### COOIS | Planned Orders Automation
+### 2. COOIS | Planned Orders
 
-Automates SAP planned-order component extraction, identifies newly appearing records, and highlights changes in Excel.
+Extracts planned-order component requirements, identifies newly appearing records, and highlights changes in Excel.
 
-- **Execution Flow:** [View COOIS Workflow Diagram](diagrams/COOIS-workflow.png)
-- **Source Code:** [View COOIS Script](scripts/Export_coois_REDACTED.py)
+- **[View Execution Flow](diagrams/COOIS-workflow.png)**
+- **[View Redacted Source Code](scripts/Export_coois_REDACTED.py)**
 
-### MB51 | Goods Movements Automation
+### 3. MB51 | Goods Movements
 
-Automates SAP goods movement extraction and maintains historical Excel records through incremental updates, duplicate prevention, and a four-day reporting overlap.
+Maintains historical goods movement records using incremental updates, duplicate prevention, and overlapping reporting periods.
 
-- **Execution Flow:** [View MB51 Workflow Diagram](diagrams/MB51-workflow.png)
-- **Source Code:** [View MB51 Script](scripts/Export_mb51_REDACTED.py)
+- **[View Execution Flow](diagrams/MB51-workflow.png)**
+- **[View Redacted Source Code](scripts/Export_mb51_REDACTED.py)**
 
-### ZQ_ME_001 | Purchasing Orders Automation
+### 4. ZQ_ME_001 | Purchasing Orders
 
-Automates SAP purchasing-order extraction and maintains an updated Excel dataset using incremental imports, duplicate detection, and a four-day reporting overlap.
+Maintains historical purchasing datasets through incremental imports, validation, and duplicate detection.
 
-- **Execution Flow:** [View ZQ_ME_001 Workflow Diagram](diagrams/ZQME001-workflow.png)
-- **Source Code:** [View ZQ_ME_001 Script](scripts/Export_zqme001_REDACTED.py)
+- **[View Execution Flow](diagrams/ZQME001-workflow.png)**
+- **[View Redacted Source Code](scripts/Export_zqme001_REDACTED.py)**
 
-### V/LD - Sales Reporting
-Planned future automation.
+### 5. V/LD | Sales Reporting
 
-## Technical Approach
+**Status:** Planned development.
 
-The project uses:
+## Technology Stack
 
 - Python
 - SAP GUI Scripting
 - pywin32
 - pywinauto
 - openpyxl
-- Windows COM automation
-
-## Key Features
-
-- Automated SAP transaction navigation
-- SAP screen and status verification
-- Windows dialog handling
-- Incremental Excel updates
-- Duplicate detection
-- Data validation
-- Recovery mechanisms
-- Controlled error handling
+- Windows COM Automation
 
 ## Development Status
 
-The CL30N, COOIS, MB51, and ZQ_ME_001 automation scripts are implemented.
+**Implemented:**
+- CL30N
+- COOIS
+- MB51
+- ZQ_ME_001
 
-V/LD automation is planned.
+**Planned:**
+- V/LD
 
-## Source Code
+## Source Code Notice
 
-The implementations are being reviewed for public documentation and sanitized publication.
+Published scripts are redacted demonstration copies.
 
-## Portfolio
+Sensitive organizational identifiers, configuration values, and internal references have been replaced with `****`.
 
-[Return to Automation Portfolio](https://github.com/Mesteru01/Automation-portfolio)
+The original automation structure and execution sequence have been preserved.
+
+These versions are intended for portfolio demonstration rather than production execution.
+
+## Navigation
+
+[← Return to Automation Portfolio](../README.md)
