@@ -63,3 +63,19 @@ Additional automation involving Excel, APIs, and business applications.
 - Stock Availability API Integration — Documentation in preparation
 - Excel VBA Automation — Documentation in preparation
 - Additional Python Utilities — Documentation in preparation
+
+### 7. Legacy Projects & Earlier Implementations
+
+A collection of earlier automation projects that document
+the evolution of my programming skills and technical approaches.
+
+These implementations are no longer part of my current
+operational workflows but are preserved for historical
+reference and portfolio purposes.
+
+- [SAP Automation with AutoIt](https://github.com/Mesteru01/AutoIT-bot)
+  - Earlier SAP GUI automation covering material creation,
+    pricing, and purchasing records.
+  - Superseded by Python-based SAP GUI automation.
+
+- Additional legacy Python projects (coming soon)
