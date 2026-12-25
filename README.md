@@ -27,13 +27,9 @@ Automation supporting connector requests, material creation, pricing, purchasing
 
 ### 2. SAP Data Extraction
 
-Automated extraction and maintenance of operational SAP datasets, including validation, incremental updates, and recovery mechanisms.
+Automated extraction and maintenance of operational SAP datasets.
 
-- CL30N — Material classification and component information
-- COOIS — Planned orders and component requirements
-- MB51 — Goods movements and receiving records
-- ZQ_ME_001 — Purchasing orders and related information
-- V/LD — Planned development
+[Explore SAP Data Extraction](02-sap-data-extraction/)
 
 ### 3. Data Processing & Centralization
 
