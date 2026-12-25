@@ -21,7 +21,6 @@ This portfolio is organized by business purpose, connecting practical automation
 
 Automation supporting connector requests, material creation, pricing, purchasing records, and ordering preparation.
 
-- [SAP Automation with AutoIt](https://github.com/Mesteru01/AutoIT-bot) — Historical implementation
 - Python SAP GUI Automation (MM01, VK31, ME11) — Current implementation; documentation in preparation
 - SAP Ordering (ME51, ME59N) — Future development
 - PKT Ordering Preparation — Current implementation; documentation in preparation
