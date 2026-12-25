@@ -1,7 +1,7 @@
 ## Project Overview
 This project is an automated Python pipeline developed to streamline the daily processing, cleaning, and consolidation of multiple SAP data exports. Built as a personal workflow optimization tool, it eliminates manual spreadsheet manipulation by automatically ingesting raw reports, applying necessary transformations, and aggregating the data into a centralized master dashboard.
 
-![View SAP Export Pipeline Workflow](diagrams/SAP-export-pipeline-workflow.png)
+![View SAP Export Pipeline Workflow](SAP-export-pipeline-workflow.png)
 
 ## Core Technologies
 The pipeline relies on the following libraries to handle everything from heavy data manipulation to native Windows application control:
