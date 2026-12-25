@@ -35,7 +35,7 @@ Automated extraction and maintenance of operational SAP datasets.
 
 Standardizing, cleaning, transforming, and consolidating SAP and Excel datasets.
 
-[SAP Export Pipeline](https://github.com/Mesteru01/sap-export-pipeline)
+[SAP Export Pipeline](03-data-processing)
 
 ### 4. Reporting & Analytics
 
