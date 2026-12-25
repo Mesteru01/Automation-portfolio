@@ -21,3 +21,30 @@ The pipeline is modular and configured to process various standard and custom SA
 * Inventory & Stock Management (e.g., MD07 across multiple regions, LX03)
 * Classification & Production Orders (e.g., CL30N, COOIS variants)
 * Custom Regional Workflow, Receiving, and Open Order Reports
+
+## Implementation
+
+### 1. Excel Conversion & Standardization
+
+Converts raw SAP Excel and CSV exports into standardized XLSX files.
+
+- **Execution Flow:** [View Excel Conversion Diagram](diagrams/Conversion-workflow.png)
+- **Source Code:** [View Conversion Script](scripts/Conversion_into_XLSX_REDACTED.py)
+
+### 2. Data Processing & Centralization
+
+Transforms standardized SAP datasets, applies business rules, and consolidates the results into reporting-ready Excel workbooks.
+
+- **Execution Flow:** [View Processing & Centralization Diagram](diagrams/Processing-Centralization-workflow.png)
+
+**Python Implementations:**
+
+- **Main Controller:** [main_REDACTED.py](scripts/main_REDACTED.py)
+- **Transformation Engine:** [transformation_REDACTED.py](scripts/transformation_REDACTED.py)
+- **Centralization Engine:** [centralization_REDACTED.py](scripts/centralization_REDACTED.py)
+
+> **Redaction Notice:** These scripts are demonstration copies. Sensitive organizational identifiers and configuration values have been replaced with `****`. The original processing structure has been preserved.
+
+## Navigation
+
+[← Return to Automation Portfolio](../README.md)
