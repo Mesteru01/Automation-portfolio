@@ -41,7 +41,7 @@ Standardizing, cleaning, transforming, and consolidating SAP and Excel datasets.
 
 Transforming operational data into reports supporting business decisions.
 
-- [KPI Reporting Engine](https://github.com/Mesteru01/04-report-analytics)
+[KPI Reporting Engine](04-report-analytics/)
 
 ### 5. PLM & Workflow Automation
 
