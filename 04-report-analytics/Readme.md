@@ -13,7 +13,7 @@ The automation combines purchasing records from ZQME001 with goods movements fro
 
 ## Technical Workflow
 
-[View KPI Reporting Workflow](diagrams/KPI-reporting-workflow.png)
+![View KPI Reporting Workflow](KPI-reporting-workflow.png)
 
 ## Implementation
 
